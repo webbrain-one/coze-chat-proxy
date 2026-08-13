@@ -1,3 +1,5 @@
+
+
 # coze-chat-proxy
 
 ##### 核心：[coze-discord-proxy](https://github.com/deanxv/coze-discord-proxy)
@@ -27,7 +29,7 @@
 
 2. `SERVER_PORT：8080`  服务端口,，默认`8080`
 
-3. `BOT_CONFIG：bot.json` discord-bot配置文件，默认`bot.json`
+3. `BOT_CONFIG：./data/bot.json` discord-bot配置文件，默认`./data/bot.json`
 
 4. `AUTH_TOKEN`:`123456` 请求头校验的值（前后端统一）,配置此参数后，每次发起请求时请求头加上`Authorization`
    参数，即`header`中添加 `Authorization：Bearer 123456`，默认`1234567890:ABCDEFGHIJKLMNOPQRSTUVWXYZ`
